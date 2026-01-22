@@ -1,0 +1,242 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-around;
+    height: 90px;
+    background-color: black;
+
+
+
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+.num {
+    display: flex;
+    align-items: center;
+    background-color: #fe607c;
+    border-radius: 50px;
+    height: 50px;
+    width: 200px;
+    justify-content: center;
+
+
+}
+
+.num1 {
+    display: flex;
+    align-items: center;
+}
+
+.part1 {
+    background-color: #f832563a;
+    height: 600px;
+}
+
+.img1 {
+    display: flex;
+    height: 600px;
+}
+
+.img2 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.pp {
+    font-size: 4.375rem;
+    color: black;
+}
+
+.but {
+    border: none;
+    border: 1px solid black;
+    padding: 20px;
+    border-radius: 50px;
+    background-color: #f142633a;
+}
+
+.but:hover {
+    background-color: black;
+    color: white;
+}
+
+.img3 {
+    display: flex;
+    gap: 10px;
+    font-size: 1.125rem;
+}
+
+.but1 {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.part2 {
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.pp1 {
+    font-size: 3rem;
+    color: black;
+}
+
+.pp2 {
+    width: 600px;
+    text-align: center;
+}
+
+.cart1 {
+    background-image: url(./mexico-city.png);
+    background-repeat: no-repeat;
+    height: 270px;
+    display: flex;
+    flex-direction: column;
+    color: white;
+    justify-content: center;
+    width: 250px;
+    border: 2px solid #fe607c;
+    border-radius: 50px;
+
+
+}
+
+.hh1 {
+    text-align: center;
+    width: 260px;
+}
+
+.part3{
+    display: flex;
+    gap: 15px;
+    
+    justify-content: center;
+}
+.icon1{
+    width: 100px;
+    height: 100px;
+    display: flex;
+    border-radius: 60px;
+    
+}
+.icon11{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   height: 500px;
+}
+.part4{
+    display: flex;
+    height: 500px;
+    align-items: center;
+    justify-content: center;
+}
+.img4{
+    height: 350px;
+    width: 350px;
+    display: flex;
+    border-radius: 50px;
+    
+    
+}
+.pp3{
+    width: 600px;
+    height: 400px;
+}
+.pp4{
+    background-color: #fe607c;
+    width: 200px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 70px;
+    text-align: center;
+    height: 100px;
+    justify-content: center;
+    color: white;
+    padding: 20px;
+    
+}
+.daa{
+    height: 00px;
+}
+.ph1{
+    width: 300px;
+    height: 300px;
+    display: flex;
+    border-radius: 80px;
+}
+.daa1{
+    display: flex;
+    gap: 20px;
+    
+}
+.but2{
+     border: none;
+    border: 1px solid black;
+    padding: 20px;
+    border-radius: 50px;
+    background-color: #fe607c;
+    color: white;
+    width: 300px;
+}
+.but2:hover{
+    background-color: black;
+}
+.mam{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+.pp5{
+    display: flex;
+    gap: 15px;
+}
+.ph2{
+    width: 50px;
+    height: 50px;
+}
+.pp6{
+    width: 300px;
+}
+.pp7{
+    display: flex;
+    flex-direction: column;
+}
+.part5{
+    height: 700px;
+    display: flex;
+    align-items: center;
+    background-color: #fe607c;
+    
+    
+}
+.ph3{
+    height: 649px;
+    width: 340px;
+}
+.img5{
+    height: 150px;
+    
+}
